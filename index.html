@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register & Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- REGISTER FORM -->
+    <form id="registerForm" class="form active">
+        <h2>Register</h2>
+        <p class="subtitle">Signup now and get full access to our app.</p>
+
+        <div class="input-group">
+            <input type="text" placeholder="Firstname" required>
+            <input type="text" placeholder="Lastname" required>
+        </div>
+
+        <input type="email" id="regEmail" placeholder="Email" required>
+
+        <div class="password-box">
+            <input type="password" id="regPass" placeholder="Password" required>
+            <span class="toggle" onclick="togglePassword('regPass')">👁️</span>
+        </div>
+
+        <div class="password-box">
+            <input type="password" id="regConfirm" placeholder="Confirm password" required>
+            <span class="toggle" onclick="togglePassword('regConfirm')">👁️</span>
+        </div>
+
+        <button type="button" class="btn" onclick="registerUser()">Submit</button>
+
+        <p class="switch">Already have an account? <a onclick="showLogin()">Signin</a></p>
+    </form>
+
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm" class="form">
+        <h2>Login</h2>
+        <p class="subtitle">Welcome back! Login to continue.</p>
+
+        <input type="email" id="loginEmail" placeholder="Email" required>
+
+        <div class="password-box">
+            <input type="password" id="loginPass" placeholder="Password" required>
+            <span class="toggle" onclick="togglePassword('loginPass')">👁️</span>
+        </div>
+
+        <button type="button" class="btn" onclick="loginUser()">Login</button>
+
+        <p class="switch">Don't have an account? <a onclick="showRegister()">Signup</a></p>
+    </form>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
